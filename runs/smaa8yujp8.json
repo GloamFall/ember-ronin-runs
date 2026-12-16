@@ -1,0 +1,13 @@
+{
+  "id": "smaa8yujp8",
+  "kind": "run",
+  "character": "test",
+  "stage": "0",
+  "seed": "0",
+  "outcome": "test",
+  "description": "E2E mirror test",
+  "summary": "synthetic",
+  "recording": "{\"test\":true}",
+  "encoding": "json",
+  "created_at": 1797432298681
+}
